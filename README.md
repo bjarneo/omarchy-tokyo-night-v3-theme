@@ -1,10 +1,8 @@
 # Tokyo Night v3 for Omarchy
 
-This dark theme pairs the Tokyo Night palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
+This dark theme pairs the Tokyo Night palette with six 6K Stillframe wallpapers. Each scene uses the indigo, cyan, lavender, coral and orange of the theme. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Downpour, Terminus, Relay, Velocity](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Arterial, Last Order, Scramble, First Snow, Hanami, Fujimi](screenshots/gallery.webp)
 
 ## Install
 
@@ -22,10 +20,12 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 
 | Wallpaper | Scene | Intro |
 | --- | --- | --- |
-| [Downpour](backgrounds/1-downpour.webp) | A lone umbrella in a neon alley. | [Play](backgrounds/intros/1-downpour.mp4) |
-| [Terminus](backgrounds/2-terminus.webp) | A late train beside a wet platform. | [Play](backgrounds/intros/2-terminus.mp4) |
-| [Relay](backgrounds/3-relay.webp) | A red broadcast tower against deep blue clouds. | [Play](backgrounds/intros/3-relay.mp4) |
-| [Velocity](backgrounds/4-velocity.webp) | Red tail lights beneath a city overpass. | [Play](backgrounds/intros/4-velocity.mp4) |
+| [Arterial](backgrounds/1-arterial.webp) | An expressway winds through the city to the red lights of Tokyo Tower. | The city lights start and the traffic flows to the tower. [Play](backgrounds/intros/1-arterial.mp4) |
+| [Last Order](backgrounds/2-lastorder.webp) | A lone customer at a ramen stall under a railway bridge. | The stall lamp flickers on and a train crosses the bridge. [Play](backgrounds/intros/2-lastorder.mp4) |
+| [Scramble](backgrounds/3-scramble.webp) | A taxi and a lone umbrella on an empty scramble crossing. | The signal turns red and the taxi brakes in the rain. [Play](backgrounds/intros/3-scramble.mp4) |
+| [First Snow](backgrounds/4-firstsnow.webp) | A vending machine lights fresh snow on a hillside lane. | The vending machine starts and its light spreads over the snow. [Play](backgrounds/intros/4-firstsnow.mp4) |
+| [Hanami](backgrounds/5-hanami.webp) | Paper lanterns glow under cherry trees along a dark canal. | The lanterns start one by one and petals fall on the water. [Play](backgrounds/intros/5-hanami.mp4) |
+| [Fujimi](backgrounds/6-fujimi.webp) | Mount Fuji behind the Shinjuku skyline at dusk. | The sun sets behind the ridge and the skyline lights up. [Play](backgrounds/intros/6-fujimi.mp4) |
 
 Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
 
